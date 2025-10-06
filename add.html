@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Mood & Habit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>➕ Add New Entry</h1>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="add.html">Add Entry</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <form id="entryForm">
+        <label for="date">Date:</label>
+        <input type="date" id="date" required>
+
+        <label for="mood">Mood:</label>
+        <select id="mood" required>
+          <option value="">--Select Mood--</option>
+          <option value="😀">Happy</option>
+          <option value="😐">Neutral</option>
+          <option value="😢">Sad</option>
+          <option value="😡">Angry</option>
+          <option value="😴">Tired</option>
+        </select>
+
+        <label for="habit">Habit Completed:</label>
+        <input type="text" id="habit" placeholder="What healthy habit did you complete today?" required>
+
+        <button type="submit">Save Entry</button>
+        <p id="formMsg" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Track your habits for a better tomorrow!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
